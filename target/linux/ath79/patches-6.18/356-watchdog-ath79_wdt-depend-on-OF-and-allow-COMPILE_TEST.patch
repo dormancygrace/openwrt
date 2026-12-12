@@ -1,3 +1,4 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Rosen Penev <rosenp@gmail.com>
 Subject: [PATCH] watchdog: ath79_wdt: depend on OF and allow COMPILE_TEST
 
@@ -21,7 +22,7 @@ Signed-off-by: Rosen Penev <rosenp@gmail.com>
  	  AR71XX/AR724X/AR913X SoCs.
 --- a/drivers/watchdog/ath79_wdt.c
 +++ b/drivers/watchdog/ath79_wdt.c
-@@ -295,13 +295,11 @@ static void ath79_wdt_shutdown(struct platform_device *pdev)
+@@ -295,13 +295,11 @@ static void ath79_wdt_shutdown(struct pl
  	ath79_wdt_disable();
  }
  
@@ -35,7 +36,7 @@ Signed-off-by: Rosen Penev <rosenp@gmail.com>
  
  static struct platform_driver ath79_wdt_driver = {
  	.probe		= ath79_wdt_probe,
-@@ -309,7 +307,7 @@ static struct platform_driver ath79_wdt_driver = {
+@@ -309,7 +307,7 @@ static struct platform_driver ath79_wdt_
  	.shutdown	= ath79_wdt_shutdown,
  	.driver		= {
  		.name	= DRIVER_NAME,
